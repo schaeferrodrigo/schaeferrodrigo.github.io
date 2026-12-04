@@ -221,18 +221,6 @@
    .bars { width: 100%; }
 
 
-   /* Collaborations & Services
-   --------------------------------------------------------------------- */
-   #collaborations h1 {
-      font-size: 28px;
-      line-height: 36px;
-   }
-   #collaborations .header-col {
-      padding-top: 0;
-      margin-bottom: 24px;
-   }
-   #collaborations .main-col { padding-right: 30px; }
-
    /* Teaching year filter
    --------------------------------------------------------------------- */
    #pub .teaching-wrap .year-nav-col {

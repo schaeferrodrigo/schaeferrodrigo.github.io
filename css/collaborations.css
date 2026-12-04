@@ -1,0 +1,40 @@
+/* Page styles load independently of the shared stylesheet cache. */
+#collaborations {
+   background: #fff;
+   padding: 90px 0 72px;
+   font-size: 16px;
+}
+#collaborations .intro,
+#collaborations .collaboration-section {
+   margin-bottom: 48px;
+   padding-bottom: 24px;
+   border-bottom: 1px solid #E8E8E8;
+}
+#collaborations .header-col { padding-top: 9px; }
+#collaborations .main-col { padding-right: 10%; }
+#collaborations h2,
+#collaborations h3 {
+   font: 18px/24px 'opensans-bold', sans-serif;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+}
+#collaborations h2 span {
+   display: inline-block;
+   border-bottom: 3px solid #11ABB0;
+   padding-bottom: 6px;
+}
+#collaborations section { scroll-margin-top: 72px; }
+#collaborations a:hover,
+#collaborations a:focus { text-decoration: underline; }
+
+@media only screen and (max-width: 767px) {
+   #collaborations h1 {
+      font-size: 28px;
+      line-height: 36px;
+   }
+   #collaborations .header-col {
+      padding-top: 0;
+      margin-bottom: 24px;
+   }
+   #collaborations .main-col { padding-right: 30px; }
+}
